@@ -1,0 +1,5 @@
+{
+  "name": "ELEMENTALAB",
+  "description": "An interactive, AI-powered periodic table designed for memorization, featuring flashcards, quizzes, and Google Gemini integration for real-time data and visual mnemonics.",
+  "requestFramePermissions": []
+}
